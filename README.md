@@ -11,7 +11,7 @@
 - **웹 버전**: [GitHub Pages에서 읽기](https://ksangki.github.io/beyond-code-era/)
 - **발표 자료**: [1시간 발표용 슬라이드](https://ksangki.github.io/beyond-code-era/presentation/) · 웹 버전 첫 화면에서도 연결된다
 - **오프닝 영상**: [60초 모션그래픽](https://ksangki.github.io/beyond-code-era/media/opening.mp4) · 웹 버전 첫 화면에도 실려 있다
-- **EPUB**: [`코드-너머의-시대-v1.0.4.epub`](코드-너머의-시대-v1.0.4.epub) 다운로드
+- **EPUB**: [`코드-너머의-시대-v1.0.5.epub`](코드-너머의-시대-v1.0.5.epub) 다운로드
 
 ## 판 이력
 
@@ -49,3 +49,6 @@
 ## 라이선스
 
 책 본문은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)(저작자 표시·비영리·동일조건 변경허락)으로 배포한다. EPUB 판권 면과 같은 표기다.
+
+
+v1.0.5 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-era/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8%EC%9D%98-%EC%8B%9C%EB%8C%80-v1.0.5.epub)
